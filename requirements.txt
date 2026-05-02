@@ -1,0 +1,8 @@
+# GeoTurtle compiler
+#
+# The compiler itself only needs the Python standard library; the
+# `turtle` and `tkinter` modules ship with CPython on every supported
+# platform. Python 3.10 or newer is required because the source uses
+# PEP 604 union types (e.g. `int | None`).
+#
+# No third-party dependencies are needed.
